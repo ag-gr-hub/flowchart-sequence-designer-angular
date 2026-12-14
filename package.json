@@ -41,7 +41,7 @@
     "@angular/platform-browser": "^22.2.3",
     "@angular/platform-browser-dynamic": "^22.2.3",
     "@jest/globals": "^30.5.1",
-    "@playwright/test": "^1.65.0",
+    "@playwright/test": "^1.66.0",
     "@swc/core": "^1.16.22",
     "@swc/jest": "^0.2.39",
     "@types/jest": "^30.0.0",
